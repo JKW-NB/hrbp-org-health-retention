@@ -1,0 +1,1091 @@
+{
+  "cleaning_log": {
+    "raw_rows": 1480,
+    "raw_cols": 38,
+    "exact_duplicates": 7,
+    "empid_duplicates_removed": 10,
+    "travel_typo_fixed": 7,
+    "missing_years_with_mgr": 57,
+    "constant_cols_dropped": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ],
+    "clean_rows": 1470,
+    "clean_cols": 38
+  },
+  "overview": {
+    "headcount": 1470,
+    "leavers": 237,
+    "overall_attrition_rate": 16.12,
+    "annual_payroll": 114711708,
+    "total_replacement_cost": 11465199,
+    "replacement_cost_pct_of_payroll": 9.99
+  },
+  "by_department": [
+    {
+      "group": "Sales",
+      "n": 446,
+      "leavers": 92,
+      "attrition_rate": 20.6,
+      "avg_income": 6959.0,
+      "median_income": 5754.0,
+      "leaver_avg_income": 5908.0,
+      "stayer_avg_income": 7232.0
+    },
+    {
+      "group": "Human Resources",
+      "n": 63,
+      "leavers": 12,
+      "attrition_rate": 19.0,
+      "avg_income": 6655.0,
+      "median_income": 3886,
+      "leaver_avg_income": 3716.0,
+      "stayer_avg_income": 7346.0
+    },
+    {
+      "group": "Research & Development",
+      "n": 961,
+      "leavers": 133,
+      "attrition_rate": 13.8,
+      "avg_income": 6281.0,
+      "median_income": 4374,
+      "leaver_avg_income": 4108.0,
+      "stayer_avg_income": 6630.0
+    }
+  ],
+  "by_jobrole": [
+    {
+      "group": "Sales Representative",
+      "n": 83,
+      "leavers": 33,
+      "attrition_rate": 39.8,
+      "avg_income": 2626,
+      "median_income": 2579,
+      "leaver_avg_income": 2365.0,
+      "stayer_avg_income": 2798.0
+    },
+    {
+      "group": "Laboratory Technician",
+      "n": 259,
+      "leavers": 62,
+      "attrition_rate": 23.9,
+      "avg_income": 3237.0,
+      "median_income": 2886,
+      "leaver_avg_income": 2919.0,
+      "stayer_avg_income": 3337.0
+    },
+    {
+      "group": "Human Resources",
+      "n": 52,
+      "leavers": 12,
+      "attrition_rate": 23.1,
+      "avg_income": 4236.0,
+      "median_income": 3093.0,
+      "leaver_avg_income": 3716.0,
+      "stayer_avg_income": 4392.0
+    },
+    {
+      "group": "Sales Executive",
+      "n": 326,
+      "leavers": 57,
+      "attrition_rate": 17.5,
+      "avg_income": 6924.0,
+      "median_income": 6231.0,
+      "leaver_avg_income": 7489,
+      "stayer_avg_income": 6805.0
+    },
+    {
+      "group": "Research Scientist",
+      "n": 292,
+      "leavers": 47,
+      "attrition_rate": 16.1,
+      "avg_income": 3240.0,
+      "median_income": 2888.0,
+      "leaver_avg_income": 2780.0,
+      "stayer_avg_income": 3328.0
+    },
+    {
+      "group": "Manufacturing Director",
+      "n": 145,
+      "leavers": 10,
+      "attrition_rate": 6.9,
+      "avg_income": 7295.0,
+      "median_income": 6447,
+      "leaver_avg_income": 7366.0,
+      "stayer_avg_income": 7290.0
+    },
+    {
+      "group": "Healthcare Representative",
+      "n": 131,
+      "leavers": 9,
+      "attrition_rate": 6.9,
+      "avg_income": 7529.0,
+      "median_income": 6811,
+      "leaver_avg_income": 8548.0,
+      "stayer_avg_income": 7454.0
+    },
+    {
+      "group": "Manager",
+      "n": 102,
+      "leavers": 5,
+      "attrition_rate": 4.9,
+      "avg_income": 17182.0,
+      "median_income": 17454.0,
+      "leaver_avg_income": 16797.0,
+      "stayer_avg_income": 17201.0
+    },
+    {
+      "group": "Research Director",
+      "n": 80,
+      "leavers": 2,
+      "attrition_rate": 2.5,
+      "avg_income": 16034.0,
+      "median_income": 16510.0,
+      "leaver_avg_income": 19396.0,
+      "stayer_avg_income": 15947.0
+    }
+  ],
+  "by_overtime": [
+    {
+      "group": "Yes",
+      "n": 416,
+      "leavers": 127,
+      "attrition_rate": 30.5,
+      "avg_income": 6549.0,
+      "median_income": 5062.0,
+      "leaver_avg_income": 4690.0,
+      "stayer_avg_income": 7365.0
+    },
+    {
+      "group": "No",
+      "n": 1054,
+      "leavers": 110,
+      "attrition_rate": 10.4,
+      "avg_income": 6485.0,
+      "median_income": 4880.0,
+      "leaver_avg_income": 4899.0,
+      "stayer_avg_income": 6670.0
+    }
+  ],
+  "by_travel": [
+    {
+      "group": "Travel_Frequently",
+      "n": 277,
+      "leavers": 69,
+      "attrition_rate": 24.9,
+      "avg_income": 6194.0,
+      "median_income": 4735,
+      "leaver_avg_income": 4281.0,
+      "stayer_avg_income": 6828.0
+    },
+    {
+      "group": "Travel_Rarely",
+      "n": 1043,
+      "leavers": 156,
+      "attrition_rate": 15.0,
+      "avg_income": 6620.0,
+      "median_income": 4960,
+      "leaver_avg_income": 4976.0,
+      "stayer_avg_income": 6909.0
+    },
+    {
+      "group": "Non-Travel",
+      "n": 150,
+      "leavers": 12,
+      "attrition_rate": 8.0,
+      "avg_income": 6262.0,
+      "median_income": 4974.0,
+      "leaver_avg_income": 5241.0,
+      "stayer_avg_income": 6351.0
+    }
+  ],
+  "by_tenure": [
+    {
+      "group": "0-1年(融入期)",
+      "n": 215,
+      "leavers": 75,
+      "attrition_rate": 34.9,
+      "avg_income": 4565.0,
+      "median_income": 2853,
+      "leaver_avg_income": 3143.0,
+      "stayer_avg_income": 5327.0
+    },
+    {
+      "group": "2-3年(成长期)",
+      "n": 255,
+      "leavers": 47,
+      "attrition_rate": 18.4,
+      "avg_income": 5017.0,
+      "median_income": 3690,
+      "leaver_avg_income": 3981.0,
+      "stayer_avg_income": 5250.0
+    },
+    {
+      "group": "4-5年(骨干期)",
+      "n": 306,
+      "leavers": 40,
+      "attrition_rate": 13.1,
+      "avg_income": 5484.0,
+      "median_income": 4344.0,
+      "leaver_avg_income": 4421.0,
+      "stayer_avg_income": 5644.0
+    },
+    {
+      "group": "6-10年(成熟期)",
+      "n": 448,
+      "leavers": 55,
+      "attrition_rate": 12.3,
+      "avg_income": 6567.0,
+      "median_income": 5667.0,
+      "leaver_avg_income": 5609.0,
+      "stayer_avg_income": 6702.0
+    },
+    {
+      "group": "10年以上(资深期)",
+      "n": 246,
+      "leavers": 20,
+      "attrition_rate": 8.1,
+      "avg_income": 10887.0,
+      "median_income": 10441.0,
+      "leaver_avg_income": 11319.0,
+      "stayer_avg_income": 10849.0
+    }
+  ],
+  "by_promo_stagnation": [
+    {
+      "group": "司龄<2年(不适用)",
+      "n": 215,
+      "leavers": 75,
+      "attrition_rate": 34.9,
+      "avg_income": 4565.0,
+      "median_income": 2853,
+      "leaver_avg_income": 3143.0,
+      "stayer_avg_income": 5327.0
+    },
+    {
+      "group": "当年晋升(0年)",
+      "n": 379,
+      "leavers": 43,
+      "attrition_rate": 11.3,
+      "avg_income": 5941.0,
+      "median_income": 4859,
+      "leaver_avg_income": 4238.0,
+      "stayer_avg_income": 6159.0
+    },
+    {
+      "group": "近期晋升(1-2年)",
+      "n": 503,
+      "leavers": 68,
+      "attrition_rate": 13.5,
+      "avg_income": 6024.0,
+      "median_income": 4559,
+      "leaver_avg_income": 4657.0,
+      "stayer_avg_income": 6238.0
+    },
+    {
+      "group": "中度停滞(3-4年)",
+      "n": 113,
+      "leavers": 14,
+      "attrition_rate": 12.4,
+      "avg_income": 8339.0,
+      "median_income": 6474,
+      "leaver_avg_income": 7580.0,
+      "stayer_avg_income": 8446.0
+    },
+    {
+      "group": "长期停滞(5年+)",
+      "n": 260,
+      "leavers": 37,
+      "attrition_rate": 14.2,
+      "avg_income": 9053.0,
+      "median_income": 7616.0,
+      "leaver_avg_income": 7941.0,
+      "stayer_avg_income": 9238.0
+    }
+  ],
+  "by_stock": [
+    {
+      "group": "0",
+      "n": 631,
+      "leavers": 154,
+      "attrition_rate": 24.4,
+      "avg_income": 6188.0,
+      "median_income": 4648,
+      "leaver_avg_income": 4664.0,
+      "stayer_avg_income": 6680.0
+    },
+    {
+      "group": "1",
+      "n": 596,
+      "leavers": 56,
+      "attrition_rate": 9.4,
+      "avg_income": 7020.0,
+      "median_income": 5224.0,
+      "leaver_avg_income": 4915.0,
+      "stayer_avg_income": 7238.0
+    },
+    {
+      "group": "2",
+      "n": 158,
+      "leavers": 12,
+      "attrition_rate": 7.6,
+      "avg_income": 6173.0,
+      "median_income": 5305.0,
+      "leaver_avg_income": 5147.0,
+      "stayer_avg_income": 6257.0
+    },
+    {
+      "group": "3",
+      "n": 85,
+      "leavers": 15,
+      "attrition_rate": 17.6,
+      "avg_income": 5829,
+      "median_income": 4523,
+      "leaver_avg_income": 5286.0,
+      "stayer_avg_income": 5945.0
+    }
+  ],
+  "by_marital": [
+    {
+      "group": "Single",
+      "n": 470,
+      "leavers": 120,
+      "attrition_rate": 25.5,
+      "avg_income": 5889.0,
+      "median_income": 4536.0,
+      "leaver_avg_income": 4396.0,
+      "stayer_avg_income": 6402.0
+    },
+    {
+      "group": "Married",
+      "n": 673,
+      "leavers": 84,
+      "attrition_rate": 12.5,
+      "avg_income": 6794.0,
+      "median_income": 5204,
+      "leaver_avg_income": 5559.0,
+      "stayer_avg_income": 6970.0
+    },
+    {
+      "group": "Divorced",
+      "n": 327,
+      "leavers": 33,
+      "attrition_rate": 10.1,
+      "avg_income": 6786.0,
+      "median_income": 5131,
+      "leaver_avg_income": 4246.0,
+      "stayer_avg_income": 7071.0
+    }
+  ],
+  "by_agegroup": [
+    {
+      "group": "18-25",
+      "n": 123,
+      "leavers": 44,
+      "attrition_rate": 35.8,
+      "avg_income": 2973.0,
+      "median_income": 2725,
+      "leaver_avg_income": 2576.0,
+      "stayer_avg_income": 3194.0
+    },
+    {
+      "group": "26-35",
+      "n": 606,
+      "leavers": 116,
+      "attrition_rate": 19.1,
+      "avg_income": 4896.0,
+      "median_income": 4306.0,
+      "leaver_avg_income": 4175.0,
+      "stayer_avg_income": 5066.0
+    },
+    {
+      "group": "36-45",
+      "n": 468,
+      "leavers": 43,
+      "attrition_rate": 9.2,
+      "avg_income": 7104.0,
+      "median_income": 5599.0,
+      "leaver_avg_income": 6001.0,
+      "stayer_avg_income": 7216.0
+    },
+    {
+      "group": "46-55",
+      "n": 226,
+      "leavers": 26,
+      "attrition_rate": 11.5,
+      "avg_income": 10928.0,
+      "median_income": 10623.0,
+      "leaver_avg_income": 8637.0,
+      "stayer_avg_income": 11226.0
+    },
+    {
+      "group": "55+",
+      "n": 47,
+      "leavers": 8,
+      "attrition_rate": 17.0,
+      "avg_income": 9198.0,
+      "median_income": 7637,
+      "leaver_avg_income": 6789.0,
+      "stayer_avg_income": 9692.0
+    }
+  ],
+  "cost_by_dept": {
+    "Research & Development": {
+      "leavers": 133,
+      "cost": 5111112,
+      "payroll": 72435408,
+      "headcount": 961
+    },
+    "Sales": {
+      "leavers": 92,
+      "cost": 5963961,
+      "payroll": 37245492,
+      "headcount": 446
+    },
+    "Human Resources": {
+      "leavers": 12,
+      "cost": 390126,
+      "payroll": 5030808,
+      "headcount": 63
+    }
+  },
+  "cost_by_role": {
+    "Laboratory Technician": {
+      "leavers": 62,
+      "cost": 1194513,
+      "headcount": 259,
+      "dept": "Research & Development"
+    },
+    "Sales Representative": {
+      "leavers": 33,
+      "cost": 474474,
+      "headcount": 83,
+      "dept": "Sales"
+    },
+    "Research Scientist": {
+      "leavers": 47,
+      "cost": 812439,
+      "headcount": 292,
+      "dept": "Research & Development"
+    },
+    "Human Resources": {
+      "leavers": 12,
+      "cost": 390126,
+      "headcount": 52,
+      "dept": "Human Resources"
+    },
+    "Manufacturing Director": {
+      "leavers": 10,
+      "cost": 807858,
+      "headcount": 145,
+      "dept": "Research & Development"
+    },
+    "Sales Executive": {
+      "leavers": 57,
+      "cost": 4793445,
+      "headcount": 326,
+      "dept": "Sales"
+    },
+    "Healthcare Representative": {
+      "leavers": 9,
+      "cost": 935094,
+      "headcount": 131,
+      "dept": "Research & Development"
+    },
+    "Research Director": {
+      "leavers": 2,
+      "cost": 698238,
+      "headcount": 80,
+      "dept": "Research & Development"
+    },
+    "Manager": {
+      "leavers": 5,
+      "cost": 1359012,
+      "headcount": 102,
+      "dept": "Research & Development"
+    }
+  },
+  "level_salary_gap": [
+    {
+      "JobLevel": "L1",
+      "n": 543,
+      "leavers": 143,
+      "attrition_rate": 26.3,
+      "leaver_avg_income": 2598.0,
+      "stayer_avg_income": 2854.0,
+      "gap_pct": -9.0
+    },
+    {
+      "JobLevel": "L2",
+      "n": 534,
+      "leavers": 52,
+      "attrition_rate": 9.7,
+      "leaver_avg_income": 5760.0,
+      "stayer_avg_income": 5474.0,
+      "gap_pct": 5.2
+    },
+    {
+      "JobLevel": "L3",
+      "n": 218,
+      "leavers": 32,
+      "attrition_rate": 14.7,
+      "leaver_avg_income": 9388.0,
+      "stayer_avg_income": 9891.0,
+      "gap_pct": -5.1
+    },
+    {
+      "JobLevel": "L4",
+      "n": 106,
+      "leavers": 5,
+      "attrition_rate": 4.7,
+      "leaver_avg_income": 13150.0,
+      "stayer_avg_income": 15620.0,
+      "gap_pct": -15.8
+    },
+    {
+      "JobLevel": "L5",
+      "n": 69,
+      "leavers": 5,
+      "attrition_rate": 7.2,
+      "leaver_avg_income": 19464.0,
+      "stayer_avg_income": 19171.0,
+      "gap_pct": 1.5
+    }
+  ],
+  "perf_summary": [
+    {
+      "PerformanceRating": "Rating 3 (达标)",
+      "n": 1244,
+      "share_pct": 84.6,
+      "avg_hike_pct": 14.0,
+      "min_hike": 11,
+      "max_hike": 19,
+      "attrition_rate": 16.1
+    },
+    {
+      "PerformanceRating": "Rating 4 (优秀)",
+      "n": 226,
+      "share_pct": 15.4,
+      "avg_hike_pct": 21.8,
+      "min_hike": 20,
+      "max_hike": 25,
+      "attrition_rate": 16.4
+    }
+  ],
+  "dept_overtime": [
+    {
+      "Department": "Human Resources",
+      "OverTime": "No",
+      "n": 46,
+      "leavers": 7,
+      "attrition_rate": 15.2
+    },
+    {
+      "Department": "Human Resources",
+      "OverTime": "Yes",
+      "n": 17,
+      "leavers": 5,
+      "attrition_rate": 29.4
+    },
+    {
+      "Department": "Research & Development",
+      "OverTime": "No",
+      "n": 690,
+      "leavers": 59,
+      "attrition_rate": 8.6
+    },
+    {
+      "Department": "Research & Development",
+      "OverTime": "Yes",
+      "n": 271,
+      "leavers": 74,
+      "attrition_rate": 27.3
+    },
+    {
+      "Department": "Sales",
+      "OverTime": "No",
+      "n": 318,
+      "leavers": 44,
+      "attrition_rate": 13.8
+    },
+    {
+      "Department": "Sales",
+      "OverTime": "Yes",
+      "n": 128,
+      "leavers": 48,
+      "attrition_rate": 37.5
+    }
+  ],
+  "dept_travel": [
+    {
+      "Department": "Human Resources",
+      "BusinessTravel": "Non-Travel",
+      "n": 6,
+      "leavers": 0,
+      "attrition_rate": 0.0
+    },
+    {
+      "Department": "Human Resources",
+      "BusinessTravel": "Travel_Frequently",
+      "n": 11,
+      "leavers": 4,
+      "attrition_rate": 36.4
+    },
+    {
+      "Department": "Human Resources",
+      "BusinessTravel": "Travel_Rarely",
+      "n": 46,
+      "leavers": 8,
+      "attrition_rate": 17.4
+    },
+    {
+      "Department": "Research & Development",
+      "BusinessTravel": "Non-Travel",
+      "n": 97,
+      "leavers": 8,
+      "attrition_rate": 8.2
+    },
+    {
+      "Department": "Research & Development",
+      "BusinessTravel": "Travel_Frequently",
+      "n": 182,
+      "leavers": 37,
+      "attrition_rate": 20.3
+    },
+    {
+      "Department": "Research & Development",
+      "BusinessTravel": "Travel_Rarely",
+      "n": 682,
+      "leavers": 88,
+      "attrition_rate": 12.9
+    },
+    {
+      "Department": "Sales",
+      "BusinessTravel": "Non-Travel",
+      "n": 47,
+      "leavers": 4,
+      "attrition_rate": 8.5
+    },
+    {
+      "Department": "Sales",
+      "BusinessTravel": "Travel_Frequently",
+      "n": 84,
+      "leavers": 28,
+      "attrition_rate": 33.3
+    },
+    {
+      "Department": "Sales",
+      "BusinessTravel": "Travel_Rarely",
+      "n": 315,
+      "leavers": 60,
+      "attrition_rate": 19.0
+    }
+  ],
+  "dept_tenure": [
+    {
+      "Department": "Human Resources",
+      "TenureBucket": "0-1年(融入期)",
+      "n": 5,
+      "leavers": 4,
+      "attrition_rate": 80.0
+    },
+    {
+      "Department": "Human Resources",
+      "TenureBucket": "10年以上(资深期)",
+      "n": 9,
+      "leavers": 1,
+      "attrition_rate": 11.1
+    },
+    {
+      "Department": "Human Resources",
+      "TenureBucket": "2-3年(成长期)",
+      "n": 16,
+      "leavers": 4,
+      "attrition_rate": 25.0
+    },
+    {
+      "Department": "Human Resources",
+      "TenureBucket": "4-5年(骨干期)",
+      "n": 15,
+      "leavers": 2,
+      "attrition_rate": 13.3
+    },
+    {
+      "Department": "Human Resources",
+      "TenureBucket": "6-10年(成熟期)",
+      "n": 18,
+      "leavers": 1,
+      "attrition_rate": 5.6
+    },
+    {
+      "Department": "Research & Development",
+      "TenureBucket": "0-1年(融入期)",
+      "n": 149,
+      "leavers": 47,
+      "attrition_rate": 31.5
+    },
+    {
+      "Department": "Research & Development",
+      "TenureBucket": "10年以上(资深期)",
+      "n": 155,
+      "leavers": 7,
+      "attrition_rate": 4.5
+    },
+    {
+      "Department": "Research & Development",
+      "TenureBucket": "2-3年(成长期)",
+      "n": 162,
+      "leavers": 21,
+      "attrition_rate": 13.0
+    },
+    {
+      "Department": "Research & Development",
+      "TenureBucket": "4-5年(骨干期)",
+      "n": 209,
+      "leavers": 24,
+      "attrition_rate": 11.5
+    },
+    {
+      "Department": "Research & Development",
+      "TenureBucket": "6-10年(成熟期)",
+      "n": 286,
+      "leavers": 34,
+      "attrition_rate": 11.9
+    },
+    {
+      "Department": "Sales",
+      "TenureBucket": "0-1年(融入期)",
+      "n": 61,
+      "leavers": 24,
+      "attrition_rate": 39.3
+    },
+    {
+      "Department": "Sales",
+      "TenureBucket": "10年以上(资深期)",
+      "n": 82,
+      "leavers": 12,
+      "attrition_rate": 14.6
+    },
+    {
+      "Department": "Sales",
+      "TenureBucket": "2-3年(成长期)",
+      "n": 77,
+      "leavers": 22,
+      "attrition_rate": 28.6
+    },
+    {
+      "Department": "Sales",
+      "TenureBucket": "4-5年(骨干期)",
+      "n": 82,
+      "leavers": 14,
+      "attrition_rate": 17.1
+    },
+    {
+      "Department": "Sales",
+      "TenureBucket": "6-10年(成熟期)",
+      "n": 144,
+      "leavers": 20,
+      "attrition_rate": 13.9
+    }
+  ],
+  "stock_marital": [
+    {
+      "MaritalStatus": "Divorced",
+      "StockOptionLevel": "0",
+      "n": 8,
+      "leavers": 3,
+      "attrition_rate": 37.5
+    },
+    {
+      "MaritalStatus": "Divorced",
+      "StockOptionLevel": "1",
+      "n": 195,
+      "leavers": 18,
+      "attrition_rate": 9.2
+    },
+    {
+      "MaritalStatus": "Divorced",
+      "StockOptionLevel": "2",
+      "n": 75,
+      "leavers": 5,
+      "attrition_rate": 6.7
+    },
+    {
+      "MaritalStatus": "Divorced",
+      "StockOptionLevel": "3",
+      "n": 49,
+      "leavers": 7,
+      "attrition_rate": 14.3
+    },
+    {
+      "MaritalStatus": "Married",
+      "StockOptionLevel": "0",
+      "n": 153,
+      "leavers": 31,
+      "attrition_rate": 20.3
+    },
+    {
+      "MaritalStatus": "Married",
+      "StockOptionLevel": "1",
+      "n": 401,
+      "leavers": 38,
+      "attrition_rate": 9.5
+    },
+    {
+      "MaritalStatus": "Married",
+      "StockOptionLevel": "2",
+      "n": 83,
+      "leavers": 7,
+      "attrition_rate": 8.4
+    },
+    {
+      "MaritalStatus": "Married",
+      "StockOptionLevel": "3",
+      "n": 36,
+      "leavers": 8,
+      "attrition_rate": 22.2
+    },
+    {
+      "MaritalStatus": "Single",
+      "StockOptionLevel": "0",
+      "n": 470,
+      "leavers": 120,
+      "attrition_rate": 25.5
+    }
+  ],
+  "cohort_stats": [
+    {
+      "cohort": "C1_一线销售高危群(Sales Rep或Sales加班)",
+      "n": 187,
+      "headcount_share": 12.7,
+      "leavers": 65,
+      "leaver_share": 27.4,
+      "attrition_rate": 34.8,
+      "replacement_cost": 3504006,
+      "cost_share": 30.6
+    },
+    {
+      "cohort": "C2_产研高压加班群(R&D+OverTime)",
+      "n": 271,
+      "headcount_share": 18.4,
+      "leavers": 74,
+      "leaver_share": 31.2,
+      "attrition_rate": 27.3,
+      "replacement_cost": 2553609,
+      "cost_share": 22.3
+    },
+    {
+      "cohort": "C3_新员工融入悬崖群(0-1年非上述)",
+      "n": 124,
+      "headcount_share": 8.4,
+      "leavers": 27,
+      "leaver_share": 11.4,
+      "attrition_rate": 21.8,
+      "replacement_cost": 787332,
+      "cost_share": 6.9
+    },
+    {
+      "cohort": "C4_基层低薪无期权群(L1且非上述)",
+      "n": 269,
+      "headcount_share": 18.3,
+      "leavers": 29,
+      "leaver_share": 12.2,
+      "attrition_rate": 10.8,
+      "replacement_cost": 500454,
+      "cost_share": 4.4
+    },
+    {
+      "cohort": "C5_其余稳态人群",
+      "n": 619,
+      "headcount_share": 42.1,
+      "leavers": 42,
+      "leaver_share": 17.7,
+      "attrition_rate": 6.8,
+      "replacement_cost": 4119798,
+      "cost_share": 35.9
+    }
+  ],
+  "roi_model": {
+    "assumptions": {
+      "replacement_cost_months_by_level": {
+        "1": 6,
+        "2": 9,
+        "3": 12,
+        "4": 18,
+        "5": 18
+      },
+      "conservative_reduction_targets": {
+        "C1": "25%",
+        "C2": "25%",
+        "C3": "30%"
+      }
+    },
+    "interventions": [
+      {
+        "cohort": "C1 一线销售攻坚包",
+        "saved_hc": 16,
+        "avg_unit_cost": 53908,
+        "savings": 862525,
+        "budget": 145000,
+        "roi_pct": 494.8
+      },
+      {
+        "cohort": "C2 产研减负与激励包",
+        "saved_hc": 18,
+        "avg_unit_cost": 34508,
+        "savings": 621148,
+        "budget": 197000,
+        "roi_pct": 215.3
+      },
+      {
+        "cohort": "C3 新人90天融入护航",
+        "saved_hc": 8,
+        "avg_unit_cost": 29160,
+        "savings": 233284,
+        "budget": 45000,
+        "roi_pct": 418.4
+      }
+    ],
+    "total_saved_hc": 42,
+    "projected_new_attrition_rate": 13.27,
+    "total_budget": 387000,
+    "total_savings": 1716957,
+    "net_benefit": 1329957,
+    "roi_pct": 343.7
+  },
+  "chi2_tests": {
+    "Department": {
+      "chi2": 10.8,
+      "df": 2,
+      "p_value": 0.004526
+    },
+    "JobRole": {
+      "chi2": 86.19,
+      "df": 8,
+      "p_value": 0.0
+    },
+    "OverTime": {
+      "chi2": 89.04,
+      "df": 1,
+      "p_value": 0.0
+    },
+    "BusinessTravel": {
+      "chi2": 24.18,
+      "df": 2,
+      "p_value": 6e-06
+    },
+    "JobLevel": {
+      "chi2": 72.53,
+      "df": 4,
+      "p_value": 0.0
+    },
+    "StockOptionLevel": {
+      "chi2": 60.6,
+      "df": 3,
+      "p_value": 0.0
+    },
+    "MaritalStatus": {
+      "chi2": 46.16,
+      "df": 2,
+      "p_value": 0.0
+    },
+    "TenureBucket": {
+      "chi2": 75.59,
+      "df": 4,
+      "p_value": 0.0
+    },
+    "AgeGroup": {
+      "chi2": 59.44,
+      "df": 4,
+      "p_value": 0.0
+    },
+    "JobSatisfaction": {
+      "chi2": 17.51,
+      "df": 3,
+      "p_value": 0.000556
+    },
+    "EnvironmentSatisfaction": {
+      "chi2": 22.5,
+      "df": 3,
+      "p_value": 5.1e-05
+    },
+    "WorkLifeBalance": {
+      "chi2": 16.33,
+      "df": 3,
+      "p_value": 0.000973
+    },
+    "JobInvolvement": {
+      "chi2": 28.49,
+      "df": 3,
+      "p_value": 3e-06
+    },
+    "PerformanceRating": {
+      "chi2": 0.01,
+      "df": 1,
+      "p_value": 0.91181
+    }
+  },
+  "t_tests": {
+    "MonthlyIncome": {
+      "leaver_mean": 4787.1,
+      "stayer_mean": 6832.7,
+      "t_stat": -7.48,
+      "p_value": 0.0
+    },
+    "Age": {
+      "leaver_mean": 33.6,
+      "stayer_mean": 37.6,
+      "t_stat": -5.83,
+      "p_value": 0.0
+    },
+    "TotalWorkingYears": {
+      "leaver_mean": 8.2,
+      "stayer_mean": 11.9,
+      "t_stat": -7.02,
+      "p_value": 0.0
+    },
+    "YearsAtCompany": {
+      "leaver_mean": 5.1,
+      "stayer_mean": 7.4,
+      "t_stat": -5.28,
+      "p_value": 0.0
+    },
+    "YearsInCurrentRole": {
+      "leaver_mean": 2.9,
+      "stayer_mean": 4.5,
+      "t_stat": -6.85,
+      "p_value": 0.0
+    },
+    "YearsSinceLastPromotion": {
+      "leaver_mean": 1.9,
+      "stayer_mean": 2.2,
+      "t_stat": -1.29,
+      "p_value": 0.197772
+    },
+    "DistanceFromHome": {
+      "leaver_mean": 10.6,
+      "stayer_mean": 8.9,
+      "t_stat": 2.89,
+      "p_value": 0.003875
+    },
+    "PercentSalaryHike": {
+      "leaver_mean": 15.1,
+      "stayer_mean": 15.2,
+      "t_stat": -0.5,
+      "p_value": 0.61409
+    },
+    "TrainingTimesLastYear": {
+      "leaver_mean": 2.6,
+      "stayer_mean": 2.8,
+      "t_stat": -2.33,
+      "p_value": 0.019779
+    },
+    "NumCompaniesWorked": {
+      "leaver_mean": 2.9,
+      "stayer_mean": 2.6,
+      "t_stat": 1.57,
+      "p_value": 0.115337
+    }
+  }
+}

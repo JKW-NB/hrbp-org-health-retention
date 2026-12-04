@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">精准留存方案：锁定 39.5% 高危人群，投入 $38.7 万撬动 344% ROI</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">左图：三大高危靶点仅占 39.5% 编制却贡献 70.0% 离职人数｜右图：针对性干预的年度成本与收益测算（保守降幅 25–30%）</text>
+<text x="32" y="92" font-size="14" font-weight="700" fill="#1B365D">A. 帕累托风险人群分层（N=1,470）</text>
+<text x="32" y="128" font-size="12.5" font-weight="700" fill="#1E293B">C1 一线销售高危群</text>
+<text x="177" y="128" font-size="11.5" fill="#64748B">离职率 34.8%</text>
+<rect x="32" y="136" width="43.2" height="10" rx="2" fill="#CBD5E1"/>
+<text x="81.2" y="145" font-size="10.5" fill="#64748B">编制占 12.7%</text>
+<rect x="32" y="149" width="93.2" height="12" rx="2" fill="#D94848"/>
+<text x="131.2" y="159" font-size="11" font-weight="700" fill="#D94848">离职占 27.4% (65人)</text>
+<text x="32" y="184" font-size="12.5" font-weight="700" fill="#1E293B">C2 产研高压加班群</text>
+<text x="177" y="184" font-size="11.5" fill="#64748B">离职率 27.3%</text>
+<rect x="32" y="192" width="62.6" height="10" rx="2" fill="#CBD5E1"/>
+<text x="100.6" y="201" font-size="10.5" fill="#64748B">编制占 18.4%</text>
+<rect x="32" y="205" width="106.1" height="12" rx="2" fill="#E05A47"/>
+<text x="144.1" y="215" font-size="11" font-weight="700" fill="#E05A47">离职占 31.2% (74人)</text>
+<text x="32" y="240" font-size="12.5" font-weight="700" fill="#1E293B">C3 新人融入悬崖群</text>
+<text x="177" y="240" font-size="11.5" fill="#64748B">离职率 21.8%</text>
+<rect x="32" y="248" width="28.6" height="10" rx="2" fill="#CBD5E1"/>
+<text x="66.6" y="257" font-size="10.5" fill="#64748B">编制占 8.4%</text>
+<rect x="32" y="261" width="38.8" height="12" rx="2" fill="#E68A00"/>
+<text x="76.8" y="271" font-size="11" font-weight="700" fill="#E68A00">离职占 11.4% (27人)</text>
+<text x="32" y="296" font-size="12.5" font-weight="700" fill="#1E293B">C4 基层L1低薪群</text>
+<text x="177" y="296" font-size="11.5" fill="#64748B">离职率 10.8%</text>
+<rect x="32" y="304" width="62.2" height="10" rx="2" fill="#CBD5E1"/>
+<text x="100.2" y="313" font-size="10.5" fill="#64748B">编制占 18.3%</text>
+<rect x="32" y="317" width="41.5" height="12" rx="2" fill="#4A607A"/>
+<text x="79.5" y="327" font-size="11" font-weight="700" fill="#475569">离职占 12.2% (29人)</text>
+<text x="32" y="352" font-size="12.5" font-weight="700" fill="#1E293B">C5 其余稳态人群</text>
+<text x="177" y="352" font-size="11.5" fill="#64748B">离职率 6.8%</text>
+<rect x="32" y="360" width="143.1" height="10" rx="2" fill="#CBD5E1"/>
+<text x="181.1" y="369" font-size="10.5" fill="#64748B">编制占 42.1%</text>
+<rect x="32" y="373" width="60.2" height="12" rx="2" fill="#CBD5E1"/>
+<text x="98.2" y="383" font-size="11" font-weight="700" fill="#475569">离职占 17.7% (42人)</text>
+<text x="460" y="92" font-size="14" font-weight="700" fill="#1B365D">B. 12 个月留存干预 ROI 测算</text>
+<rect x="460" y="112" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="134" font-size="13" font-weight="700" fill="#1B365D">C1 一线销售攻坚包</text>
+<text x="816" y="134" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +495%</text>
+<text x="474" y="157" font-size="11.5" fill="#475569">预计多留住 16 人｜投入 $14.5万 → 省替换成本 $86.3万</text>
+<rect x="460" y="186" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="208" font-size="13" font-weight="700" fill="#1B365D">C2 产研减负与激励包</text>
+<text x="816" y="208" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +215%</text>
+<text x="474" y="231" font-size="11.5" fill="#475569">预计多留住 18 人｜投入 $19.7万 → 省替换成本 $62.1万</text>
+<rect x="460" y="260" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="282" font-size="13" font-weight="700" fill="#1B365D">C3 新人90天融入护航</text>
+<text x="816" y="282" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +418%</text>
+<text x="474" y="305" font-size="11.5" fill="#475569">预计多留住 8 人｜投入 $4.5万 → 省替换成本 $23.3万</text>
+<rect x="460" y="338" width="370" height="70" rx="8" fill="#1B365D"/>
+<text x="476" y="364" font-size="13.5" font-weight="700" fill="#FFFFFF">总计：投入 $38.7 万 → 净收益 $133.0 万（ROI 343.7%）</text>
+<text x="476" y="388" font-size="12" fill="#CBD5E1">预计多留存 42 名骨干，全公司离职率由 16.12% 降至 13.27%</text>
+<text x="28" y="428" font-size="11" fill="#94A3B8">替换成本口径（SHRM 保守标准）：L1=6个月、L2=9个月、L3=12个月、L4–L5=18个月月薪；不含隐性业绩断档损失</text>
+</svg>

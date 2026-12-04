@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">存在显著“新人融入悬崖”：入职 0–1 年离职率高达 34.9%</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">员工司龄分段离职率走势（N=1,470，χ²=75.6, p&lt;0.001；入职满 2 年后流失率断崖式下降至 18.4%）</text>
+<line x1="70" y1="328.0" x2="810" y2="328.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="332.0" text-anchor="end" font-size="11.5" fill="#64748B">0%</text>
+<line x1="70" y1="272.5" x2="810" y2="272.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="276.5" text-anchor="end" font-size="11.5" fill="#64748B">10%</text>
+<line x1="70" y1="217.0" x2="810" y2="217.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="221.0" text-anchor="end" font-size="11.5" fill="#64748B">20%</text>
+<line x1="70" y1="161.6" x2="810" y2="161.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="165.6" text-anchor="end" font-size="11.5" fill="#64748B">30%</text>
+<line x1="70" y1="106.1" x2="810" y2="106.1" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="110.1" text-anchor="end" font-size="11.5" fill="#64748B">40%</text>
+<rect x="111.0" y="134.4" width="66" height="193.6" rx="4" fill="#D94848" opacity="0.88"/>
+<text x="144.0" y="124.4" text-anchor="middle" font-size="14" font-weight="700" fill="#D94848">34.9%</text>
+<text x="144.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">0-1年(融入期)</text>
+<text x="144.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 75/215人</text>
+<rect x="259.0" y="225.9" width="66" height="102.1" rx="4" fill="#E68A00" opacity="0.88"/>
+<text x="292.0" y="215.9" text-anchor="middle" font-size="14" font-weight="700" fill="#E68A00">18.4%</text>
+<text x="292.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">2-3年(成长期)</text>
+<text x="292.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 47/255人</text>
+<rect x="407.0" y="255.3" width="66" height="72.7" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="440.0" y="245.3" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">13.1%</text>
+<text x="440.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">4-5年(骨干期)</text>
+<text x="440.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 40/306人</text>
+<rect x="555.0" y="259.8" width="66" height="68.2" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="588.0" y="249.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">12.3%</text>
+<text x="588.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">6-10年(成熟期)</text>
+<text x="588.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 55/448人</text>
+<rect x="703.0" y="283.1" width="66" height="44.9" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="736.0" y="273.1" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">8.1%</text>
+<text x="736.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">10年以上(资深期)</text>
+<text x="736.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 20/246人</text>
+<rect x="330" y="92" width="460" height="54" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="346" y="114" font-size="12.5" font-weight="700" fill="#D94848">HRBP 核心诊断：招聘预期对齐与 90 天融入体系缺位</text>
+<text x="346" y="134" font-size="11.5" fill="#7F1D1D">仅占全员 14.6% 的 0–1 年新人贡献了全公司 31.6%（75/237）的离职人数。</text>
+<text x="28" y="388" font-size="11" fill="#94A3B8">数据来源：HR_Analytics.csv（N=1,470）｜建议重点建立试用期 30-60-90 天导师制与访谈预警</text>
+</svg>

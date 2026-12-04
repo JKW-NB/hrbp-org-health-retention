@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">加班与高频出差是核心推手：销售加班离职率 37.5%，出差达 33.3%</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">左图：分部门×加班离职率对比（χ²=89.0, p&lt;0.001）｜右图：分部门×出差频率离职率对比（χ²=24.2, p&lt;0.001）</text>
+<text x="52" y="91" font-size="14" font-weight="700" fill="#1B365D">A. 加班维度（OverTime）</text>
+<rect x="237" y="81" width="12" height="12" rx="2" fill="#94A3B8"/><text x="254" y="91" font-size="11.5" fill="#475569">不加班</text>
+<rect x="307" y="81" width="12" height="12" rx="2" fill="#D94848"/><text x="324" y="91" font-size="11.5" fill="#475569">常态加班</text>
+<line x1="52" y1="345.0" x2="407" y2="345.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="349.0" text-anchor="end" font-size="11" fill="#64748B">0%</text>
+<line x1="52" y1="265.0" x2="407" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="269.0" text-anchor="end" font-size="11" fill="#64748B">15%</text>
+<line x1="52" y1="185.0" x2="407" y2="185.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="189.0" text-anchor="end" font-size="11" fill="#64748B">30%</text>
+<line x1="52" y1="105.0" x2="407" y2="105.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="109.0" text-anchor="end" font-size="11" fill="#64748B">45%</text>
+<rect x="74.0" y="271.4" width="32" height="73.6" rx="3" fill="#94A3B8"/>
+<text x="90.0" y="265.4" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">13.8%</text>
+<rect x="112.0" y="145.0" width="32" height="200.0" rx="3" fill="#D94848"/>
+<text x="128.0" y="139.0" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">37.5%</text>
+<text x="109.0" y="365" text-anchor="middle" font-size="12" fill="#1E293B">销售部门</text>
+<rect x="192.3" y="299.1" width="32" height="45.9" rx="3" fill="#94A3B8"/>
+<text x="208.3" y="293.1" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">8.6%</text>
+<rect x="230.3" y="199.4" width="32" height="145.6" rx="3" fill="#D94848"/>
+<text x="246.3" y="193.4" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">27.3%</text>
+<text x="227.3" y="365" text-anchor="middle" font-size="12" fill="#1E293B">产研部门</text>
+<rect x="310.7" y="263.9" width="32" height="81.1" rx="3" fill="#94A3B8"/>
+<text x="326.7" y="257.9" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">15.2%</text>
+<rect x="348.7" y="188.2" width="32" height="156.8" rx="3" fill="#D94848"/>
+<text x="364.7" y="182.2" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">29.4%</text>
+<text x="345.7" y="365" text-anchor="middle" font-size="12" fill="#1E293B">人力部门</text>
+<text x="468" y="91" font-size="14" font-weight="700" fill="#1B365D">B. 出差维度（BusinessTravel）</text>
+<rect x="648" y="81" width="10" height="10" rx="2" fill="#1F8A70"/><text x="662" y="90" font-size="11" fill="#475569">不出差</text>
+<rect x="706" y="81" width="10" height="10" rx="2" fill="#E68A00"/><text x="720" y="90" font-size="11" fill="#475569">偶尔</text>
+<rect x="754" y="81" width="10" height="10" rx="2" fill="#D94848"/><text x="768" y="90" font-size="11" fill="#475569">频繁</text>
+<line x1="468" y1="345.0" x2="828" y2="345.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="349.0" text-anchor="end" font-size="11" fill="#64748B">0%</text>
+<line x1="468" y1="265.0" x2="828" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="269.0" text-anchor="end" font-size="11" fill="#64748B">15%</text>
+<line x1="468" y1="185.0" x2="828" y2="185.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="189.0" text-anchor="end" font-size="11" fill="#64748B">30%</text>
+<line x1="468" y1="105.0" x2="828" y2="105.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="109.0" text-anchor="end" font-size="11" fill="#64748B">45%</text>
+<rect x="496.0" y="299.7" width="30" height="45.3" rx="3" fill="#1F8A70"/>
+<text x="511.0" y="293.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F8A70">8.5%</text>
+<rect x="534.0" y="243.7" width="30" height="101.3" rx="3" fill="#E68A00"/>
+<text x="549.0" y="237.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E68A00">19.0%</text>
+<rect x="572.0" y="167.4" width="30" height="177.6" rx="3" fill="#D94848"/>
+<text x="587.0" y="161.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D94848">33.3%</text>
+<text x="548.0" y="365" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">销售部门 (Sales)</text>
+<rect x="671.0" y="301.3" width="30" height="43.7" rx="3" fill="#1F8A70"/>
+<text x="686.0" y="295.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F8A70">8.2%</text>
+<rect x="709.0" y="276.2" width="30" height="68.8" rx="3" fill="#E68A00"/>
+<text x="724.0" y="270.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E68A00">12.9%</text>
+<rect x="747.0" y="236.7" width="30" height="108.3" rx="3" fill="#D94848"/>
+<text x="762.0" y="230.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D94848">20.3%</text>
+<text x="723.0" y="365" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">产研部门 (R&D)</text>
+<text x="28" y="406" font-size="11" fill="#94A3B8">注：右图聚焦核心业务线（销售 N=446、产研 N=961），HR 部门不出差样本仅 6 人故未单列展示</text>
+</svg>

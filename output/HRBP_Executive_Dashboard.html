@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HRBP 季度组织健康度诊断与核心人才留存方案（QBR 复盘）</title>
+<style>
+  body { margin:0; padding:32px; background:#F1F5F9; font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif; color:#1E293B; }
+  .container { max-width:960px; margin:0 auto; }
+  .hero { background:#1B365D; color:#FFF; padding:32px 36px; border-radius:12px; margin-bottom:24px; }
+  .hero h1 { margin:0 0 8px 0; font-size:24px; }
+  .hero p { margin:0; color:#CBD5E1; font-size:14px; line-height:1.6; }
+  .kpi-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; margin-bottom:24px; }
+  .kpi { background:#FFF; padding:20px; border-radius:10px; box-shadow:0 1px 3px rgba(0,0,0,0.06); border-top:4px solid #1B365D; }
+  .kpi.alert { border-top-color:#D94848; }
+  .kpi.good { border-top-color:#1F8A70; }
+  .kpi .lbl { font-size:12px; color:#64748B; margin-bottom:6px; }
+  .kpi .val { font-size:26px; font-weight:700; color:#0F172A; }
+  .kpi .sub { font-size:11.5px; color:#64748B; margin-top:4px; }
+  .card { background:#FFF; padding:24px; border-radius:10px; box-shadow:0 1px 3px rgba(0,0,0,0.06); margin-bottom:20px; }
+  .card svg { width:100%; height:auto; display:block; }
+  .footer { text-align:center; font-size:12px; color:#64748B; margin-top:24px; }
+  @media print { body { background:#FFF; padding:0; } .card { box-shadow:none; page-break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <h1>组织健康度诊断与核心人才留存方案（HRBP 年度复盘）</h1>
+    <p>面向业务一号位与管理层的组织诊断报告｜基于公开数据集 HR_Analytics.csv（清洗后 N=1,470）方法论实战演练</p>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="lbl">组织总人数 / 离职率</div>
+      <div class="val">1,470 / 16.1%</div>
+      <div class="sub">全年离职 237 人（去重清洗后）</div>
+    </div>
+    <div class="kpi alert">
+      <div class="lbl">一线销售代表离职率</div>
+      <div class="val" style="color:#D94848;">39.3%</div>
+      <div class="sub">全公司均值 2.4 倍（最高危岗位）</div>
+    </div>
+    <div class="kpi alert">
+      <div class="lbl">年度隐性离职替换成本</div>
+      <div class="val" style="color:#D94848;">$1,146.5万</div>
+      <div class="sub">占年度总薪资包（$1.15亿）10.0%</div>
+    </div>
+    <div class="kpi good">
+      <div class="lbl">精准留存方案预期 ROI</div>
+      <div class="val" style="color:#1F8A70;">343.7%</div>
+      <div class="sub">投入 $38.7万 → 净收益 $133.0万</div>
+    </div>
+  </div>
+  <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+  <text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">一线销售代表离职率高达 39.3%，为公司均值的 2.4 倍</text>
+  <text x="28" y="58" font-size="12.5" fill="#64748B">各岗位年度离职率分布（清洗后样本 N=1,470，虚线为全公司均值 16.1%，卡方检验 p &lt; 0.001）</text>
+  <line x1="433.4" y1="78" x2="433.4" y2="424" stroke="#1B365D" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="439.4" y="74" font-size="11.5" font-weight="700" fill="#1B365D">全公司均值 16.1%</text>
+  <text x="228" y="111.3" text-anchor="end" font-size="13" fill="#1E293B" font-weight="700">一线销售代表 (Sales Rep)</text><rect x="240" y="95.0" width="477.6" height="22.7" rx="4" fill="#D94848"/><text x="725.6" y="111.3" font-size="13" font-weight="700" fill="#D94848">39.8%</text><text x="773.6" y="111.3" font-size="11" fill="#64748B">(离职 33/83人)</text><text x="228" y="148.0" text-anchor="end" font-size="13" fill="#1E293B" font-weight="700">研发实验技师 (Lab Tech)</text><rect x="240" y="131.7" width="286.8" height="22.7" rx="4" fill="#E68A00"/><text x="534.8" y="148.0" font-size="13" font-weight="700" fill="#E68A00">23.9%</text><text x="582.8" y="148.0" font-size="11" fill="#64748B">(离职 62/259人)</text><text x="228" y="184.7" text-anchor="end" font-size="13" fill="#1E293B" font-weight="700">人力资源专员 (HR)</text><rect x="240" y="168.3" width="277.2" height="22.7" rx="4" fill="#E68A00"/><text x="525.2" y="184.7" font-size="13" font-weight="700" fill="#E68A00">23.1%</text><text x="573.2" y="184.7" font-size="11" fill="#64748B">(离职 12/52人)</text><text x="228" y="221.3" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">区域销售主管 (Sales Exec)</text><rect x="240" y="205.0" width="210.0" height="22.7" rx="4" fill="#E68A00"/><text x="458.0" y="221.3" font-size="13" font-weight="700" fill="#E68A00">17.5%</text><text x="506.0" y="221.3" font-size="11" fill="#64748B">(离职 57/326人)</text><text x="228" y="258.0" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">研发科学家 (Scientist)</text><rect x="240" y="241.7" width="193.2" height="22.7" rx="4" fill="#4A607A"/><text x="441.2" y="258.0" font-size="13" font-weight="700" fill="#4A607A">16.1%</text><text x="489.2" y="258.0" font-size="11" fill="#64748B">(离职 47/292人)</text><text x="228" y="294.7" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">制造总监 (Mfg Dir)</text><rect x="240" y="278.3" width="82.8" height="22.7" rx="4" fill="#4A607A"/><text x="330.8" y="294.7" font-size="13" font-weight="700" fill="#4A607A">6.9%</text><text x="378.8" y="294.7" font-size="11" fill="#64748B">(离职 10/145人)</text><text x="228" y="331.3" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">大客户代表 (Healthcare Rep)</text><rect x="240" y="315.0" width="82.8" height="22.7" rx="4" fill="#4A607A"/><text x="330.8" y="331.3" font-size="13" font-weight="700" fill="#4A607A">6.9%</text><text x="378.8" y="331.3" font-size="11" fill="#64748B">(离职 9/131人)</text><text x="228" y="368.0" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">部门经理 (Manager)</text><rect x="240" y="351.7" width="58.8" height="22.7" rx="4" fill="#4A607A"/><text x="306.8" y="368.0" font-size="13" font-weight="700" fill="#4A607A">4.9%</text><text x="354.8" y="368.0" font-size="11" fill="#64748B">(离职 5/102人)</text><text x="228" y="404.7" text-anchor="end" font-size="13" fill="#1E293B" font-weight="400">研发总监 (R&D Dir)</text><rect x="240" y="388.3" width="30.0" height="22.7" rx="4" fill="#4A607A"/><text x="278.0" y="404.7" font-size="13" font-weight="700" fill="#4A607A">2.5%</text><text x="326.0" y="404.7" font-size="11" fill="#64748B">(离职 2/80人)</text>
+  <text x="28" y="456" font-size="11" fill="#94A3B8">数据来源：HR_Analytics.csv（去重清洗后 N=1,470）｜口径：年度离职率 = 离职人数 / 岗位总人数</text>
+</svg></div>
+  <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">加班与高频出差是核心推手：销售加班离职率 37.5%，出差达 33.3%</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">左图：分部门×加班离职率对比（χ²=89.0, p&lt;0.001）｜右图：分部门×出差频率离职率对比（χ²=24.2, p&lt;0.001）</text>
+<text x="52" y="91" font-size="14" font-weight="700" fill="#1B365D">A. 加班维度（OverTime）</text>
+<rect x="237" y="81" width="12" height="12" rx="2" fill="#94A3B8"/><text x="254" y="91" font-size="11.5" fill="#475569">不加班</text>
+<rect x="307" y="81" width="12" height="12" rx="2" fill="#D94848"/><text x="324" y="91" font-size="11.5" fill="#475569">常态加班</text>
+<line x1="52" y1="345.0" x2="407" y2="345.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="349.0" text-anchor="end" font-size="11" fill="#64748B">0%</text>
+<line x1="52" y1="265.0" x2="407" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="269.0" text-anchor="end" font-size="11" fill="#64748B">15%</text>
+<line x1="52" y1="185.0" x2="407" y2="185.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="189.0" text-anchor="end" font-size="11" fill="#64748B">30%</text>
+<line x1="52" y1="105.0" x2="407" y2="105.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="44" y="109.0" text-anchor="end" font-size="11" fill="#64748B">45%</text>
+<rect x="74.0" y="271.4" width="32" height="73.6" rx="3" fill="#94A3B8"/>
+<text x="90.0" y="265.4" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">13.8%</text>
+<rect x="112.0" y="145.0" width="32" height="200.0" rx="3" fill="#D94848"/>
+<text x="128.0" y="139.0" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">37.5%</text>
+<text x="109.0" y="365" text-anchor="middle" font-size="12" fill="#1E293B">销售部门</text>
+<rect x="192.3" y="299.1" width="32" height="45.9" rx="3" fill="#94A3B8"/>
+<text x="208.3" y="293.1" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">8.6%</text>
+<rect x="230.3" y="199.4" width="32" height="145.6" rx="3" fill="#D94848"/>
+<text x="246.3" y="193.4" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">27.3%</text>
+<text x="227.3" y="365" text-anchor="middle" font-size="12" fill="#1E293B">产研部门</text>
+<rect x="310.7" y="263.9" width="32" height="81.1" rx="3" fill="#94A3B8"/>
+<text x="326.7" y="257.9" text-anchor="middle" font-size="11.5" font-weight="600" fill="#475569">15.2%</text>
+<rect x="348.7" y="188.2" width="32" height="156.8" rx="3" fill="#D94848"/>
+<text x="364.7" y="182.2" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">29.4%</text>
+<text x="345.7" y="365" text-anchor="middle" font-size="12" fill="#1E293B">人力部门</text>
+<text x="468" y="91" font-size="14" font-weight="700" fill="#1B365D">B. 出差维度（BusinessTravel）</text>
+<rect x="648" y="81" width="10" height="10" rx="2" fill="#1F8A70"/><text x="662" y="90" font-size="11" fill="#475569">不出差</text>
+<rect x="706" y="81" width="10" height="10" rx="2" fill="#E68A00"/><text x="720" y="90" font-size="11" fill="#475569">偶尔</text>
+<rect x="754" y="81" width="10" height="10" rx="2" fill="#D94848"/><text x="768" y="90" font-size="11" fill="#475569">频繁</text>
+<line x1="468" y1="345.0" x2="828" y2="345.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="349.0" text-anchor="end" font-size="11" fill="#64748B">0%</text>
+<line x1="468" y1="265.0" x2="828" y2="265.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="269.0" text-anchor="end" font-size="11" fill="#64748B">15%</text>
+<line x1="468" y1="185.0" x2="828" y2="185.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="189.0" text-anchor="end" font-size="11" fill="#64748B">30%</text>
+<line x1="468" y1="105.0" x2="828" y2="105.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="460" y="109.0" text-anchor="end" font-size="11" fill="#64748B">45%</text>
+<rect x="496.0" y="299.7" width="30" height="45.3" rx="3" fill="#1F8A70"/>
+<text x="511.0" y="293.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F8A70">8.5%</text>
+<rect x="534.0" y="243.7" width="30" height="101.3" rx="3" fill="#E68A00"/>
+<text x="549.0" y="237.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E68A00">19.0%</text>
+<rect x="572.0" y="167.4" width="30" height="177.6" rx="3" fill="#D94848"/>
+<text x="587.0" y="161.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D94848">33.3%</text>
+<text x="548.0" y="365" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">销售部门 (Sales)</text>
+<rect x="671.0" y="301.3" width="30" height="43.7" rx="3" fill="#1F8A70"/>
+<text x="686.0" y="295.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F8A70">8.2%</text>
+<rect x="709.0" y="276.2" width="30" height="68.8" rx="3" fill="#E68A00"/>
+<text x="724.0" y="270.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E68A00">12.9%</text>
+<rect x="747.0" y="236.7" width="30" height="108.3" rx="3" fill="#D94848"/>
+<text x="762.0" y="230.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#D94848">20.3%</text>
+<text x="723.0" y="365" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">产研部门 (R&D)</text>
+<text x="28" y="406" font-size="11" fill="#94A3B8">注：右图聚焦核心业务线（销售 N=446、产研 N=961），HR 部门不出差样本仅 6 人故未单列展示</text>
+</svg></div>
+  <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">存在显著“新人融入悬崖”：入职 0–1 年离职率高达 34.9%</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">员工司龄分段离职率走势（N=1,470，χ²=75.6, p&lt;0.001；入职满 2 年后流失率断崖式下降至 18.4%）</text>
+<line x1="70" y1="328.0" x2="810" y2="328.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="332.0" text-anchor="end" font-size="11.5" fill="#64748B">0%</text>
+<line x1="70" y1="272.5" x2="810" y2="272.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="276.5" text-anchor="end" font-size="11.5" fill="#64748B">10%</text>
+<line x1="70" y1="217.0" x2="810" y2="217.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="221.0" text-anchor="end" font-size="11.5" fill="#64748B">20%</text>
+<line x1="70" y1="161.6" x2="810" y2="161.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="165.6" text-anchor="end" font-size="11.5" fill="#64748B">30%</text>
+<line x1="70" y1="106.1" x2="810" y2="106.1" stroke="#E2E8F0" stroke-width="1"/>
+<text x="60" y="110.1" text-anchor="end" font-size="11.5" fill="#64748B">40%</text>
+<rect x="111.0" y="134.4" width="66" height="193.6" rx="4" fill="#D94848" opacity="0.88"/>
+<text x="144.0" y="124.4" text-anchor="middle" font-size="14" font-weight="700" fill="#D94848">34.9%</text>
+<text x="144.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">0-1年(融入期)</text>
+<text x="144.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 75/215人</text>
+<rect x="259.0" y="225.9" width="66" height="102.1" rx="4" fill="#E68A00" opacity="0.88"/>
+<text x="292.0" y="215.9" text-anchor="middle" font-size="14" font-weight="700" fill="#E68A00">18.4%</text>
+<text x="292.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">2-3年(成长期)</text>
+<text x="292.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 47/255人</text>
+<rect x="407.0" y="255.3" width="66" height="72.7" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="440.0" y="245.3" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">13.1%</text>
+<text x="440.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">4-5年(骨干期)</text>
+<text x="440.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 40/306人</text>
+<rect x="555.0" y="259.8" width="66" height="68.2" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="588.0" y="249.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">12.3%</text>
+<text x="588.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">6-10年(成熟期)</text>
+<text x="588.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 55/448人</text>
+<rect x="703.0" y="283.1" width="66" height="44.9" rx="4" fill="#2B6CB0" opacity="0.88"/>
+<text x="736.0" y="273.1" text-anchor="middle" font-size="14" font-weight="700" fill="#2B6CB0">8.1%</text>
+<text x="736.0" y="350" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1E293B">10年以上(资深期)</text>
+<text x="736.0" y="368" text-anchor="middle" font-size="11" fill="#64748B">离职 20/246人</text>
+<rect x="330" y="92" width="460" height="54" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1"/>
+<text x="346" y="114" font-size="12.5" font-weight="700" fill="#D94848">HRBP 核心诊断：招聘预期对齐与 90 天融入体系缺位</text>
+<text x="346" y="134" font-size="11.5" fill="#7F1D1D">仅占全员 14.6% 的 0–1 年新人贡献了全公司 31.6%（75/237）的离职人数。</text>
+<text x="28" y="388" font-size="11" fill="#94A3B8">数据来源：HR_Analytics.csv（N=1,470）｜建议重点建立试用期 30-60-90 天导师制与访谈预警</text>
+</svg></div>
+  <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 415" width="860" height="415" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">拆穿“单身易离职”假象：真正起留存作用的是长期激励（期权）</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">婚姻状况 × 股票期权等级（StockOptionLevel）交叉诊断｜所有未婚员工均为 0 期权，已婚/离异 0 期权离职率同样超 20%</text>
+<rect x="28" y="72" width="12" height="12" rx="2" fill="#D94848"/><text x="45" y="82" font-size="11.5" fill="#334155">无期权 (Level 0)</text>
+<rect x="148" y="72" width="12" height="12" rx="2" fill="#1F8A70"/><text x="165" y="82" font-size="11.5" fill="#334155">1级期权</text>
+<rect x="236" y="72" width="12" height="12" rx="2" fill="#0F766E"/><text x="253" y="82" font-size="11.5" fill="#334155">2级期权</text>
+<rect x="324" y="72" width="12" height="12" rx="2" fill="#E68A00"/><text x="341" y="82" font-size="11.5" fill="#334155">3级期权</text>
+<line x1="75" y1="345.0" x2="815" y2="345.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="65" y="349.0" text-anchor="end" font-size="11.5" fill="#64748B">0%</text>
+<line x1="75" y1="286.2" x2="815" y2="286.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="65" y="290.2" text-anchor="end" font-size="11.5" fill="#64748B">10%</text>
+<line x1="75" y1="227.4" x2="815" y2="227.4" stroke="#E2E8F0" stroke-width="1"/>
+<text x="65" y="231.4" text-anchor="end" font-size="11.5" fill="#64748B">20%</text>
+<line x1="75" y1="168.6" x2="815" y2="168.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="65" y="172.6" text-anchor="end" font-size="11.5" fill="#64748B">30%</text>
+<line x1="75" y1="109.8" x2="815" y2="109.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="65" y="113.8" text-anchor="end" font-size="11.5" fill="#64748B">40%</text>
+<rect x="125.0" y="195.0" width="40" height="150.0" rx="3" fill="#D94848"/>
+<text x="145.0" y="188.0" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">25.5%</text>
+<text x="145.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L0 (n=470)</text>
+<text x="145.0" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#1B365D">Single (未婚)</text>
+<rect x="300.0" y="225.6" width="40" height="119.4" rx="3" fill="#D94848"/>
+<text x="320.0" y="218.6" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">20.3%</text>
+<text x="320.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L0 (n=153)</text>
+<rect x="354.0" y="289.1" width="40" height="55.9" rx="3" fill="#1F8A70"/>
+<text x="374.0" y="282.1" text-anchor="middle" font-size="12" font-weight="700" fill="#1F8A70">9.5%</text>
+<text x="374.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L1 (n=401)</text>
+<rect x="408.0" y="295.6" width="40" height="49.4" rx="3" fill="#0F766E"/>
+<text x="428.0" y="288.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">8.4%</text>
+<text x="428.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L2 (n=83)</text>
+<rect x="462.0" y="214.4" width="40" height="130.6" rx="3" fill="#E68A00"/>
+<text x="482.0" y="207.4" text-anchor="middle" font-size="12" font-weight="700" fill="#E68A00">22.2%</text>
+<text x="482.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L3 (n=36)</text>
+<text x="401.0" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#1B365D">Married (已婚)</text>
+<rect x="570.0" y="124.5" width="40" height="220.5" rx="3" fill="#D94848"/>
+<text x="590.0" y="117.5" text-anchor="middle" font-size="12" font-weight="700" fill="#D94848">37.5%</text>
+<text x="590.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L0 (n=8)</text>
+<rect x="624.0" y="290.9" width="40" height="54.1" rx="3" fill="#1F8A70"/>
+<text x="644.0" y="283.9" text-anchor="middle" font-size="12" font-weight="700" fill="#1F8A70">9.2%</text>
+<text x="644.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L1 (n=195)</text>
+<rect x="678.0" y="305.6" width="40" height="39.4" rx="3" fill="#0F766E"/>
+<text x="698.0" y="298.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0F766E">6.7%</text>
+<text x="698.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L2 (n=75)</text>
+<rect x="732.0" y="260.9" width="40" height="84.1" rx="3" fill="#E68A00"/>
+<text x="752.0" y="253.9" text-anchor="middle" font-size="12" font-weight="700" fill="#E68A00">14.3%</text>
+<text x="752.0" y="361" text-anchor="middle" font-size="10.5" fill="#64748B">L3 (n=49)</text>
+<text x="671.0" y="383" text-anchor="middle" font-size="13" font-weight="700" fill="#1B365D">Divorced (离异)</text>
+<rect x="520" y="96" width="300" height="58" rx="6" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+<text x="534" y="117" font-size="12" font-weight="700" fill="#1F8A70">长期激励杠杆：1–2级期权使流失率腰斩</text>
+<text x="534" y="137" font-size="11" fill="#14532D">已婚群体：0期权 20.3% → 1–2级期权 8.4%–9.5%</text>
+<text x="28" y="403" font-size="11" fill="#94A3B8">统计学洞察：控制期权变量后，未婚员工高流失实质反映了公司长期激励对年轻/未婚核心人才的覆盖盲区</text>
+</svg></div>
+  <div class="card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" style="background:#FFFFFF;font-family:Microsoft YaHei, PingFang SC, Segoe UI, Arial, sans-serif;">
+<text x="28" y="34" font-size="19" font-weight="700" fill="#1B365D">精准留存方案：锁定 39.5% 高危人群，投入 $38.7 万撬动 344% ROI</text>
+<text x="28" y="58" font-size="12.5" fill="#64748B">左图：三大高危靶点仅占 39.5% 编制却贡献 70.0% 离职人数｜右图：针对性干预的年度成本与收益测算（保守降幅 25–30%）</text>
+<text x="32" y="92" font-size="14" font-weight="700" fill="#1B365D">A. 帕累托风险人群分层（N=1,470）</text>
+<text x="32" y="128" font-size="12.5" font-weight="700" fill="#1E293B">C1 一线销售高危群</text>
+<text x="177" y="128" font-size="11.5" fill="#64748B">离职率 34.8%</text>
+<rect x="32" y="136" width="43.2" height="10" rx="2" fill="#CBD5E1"/>
+<text x="81.2" y="145" font-size="10.5" fill="#64748B">编制占 12.7%</text>
+<rect x="32" y="149" width="93.2" height="12" rx="2" fill="#D94848"/>
+<text x="131.2" y="159" font-size="11" font-weight="700" fill="#D94848">离职占 27.4% (65人)</text>
+<text x="32" y="184" font-size="12.5" font-weight="700" fill="#1E293B">C2 产研高压加班群</text>
+<text x="177" y="184" font-size="11.5" fill="#64748B">离职率 27.3%</text>
+<rect x="32" y="192" width="62.6" height="10" rx="2" fill="#CBD5E1"/>
+<text x="100.6" y="201" font-size="10.5" fill="#64748B">编制占 18.4%</text>
+<rect x="32" y="205" width="106.1" height="12" rx="2" fill="#E05A47"/>
+<text x="144.1" y="215" font-size="11" font-weight="700" fill="#E05A47">离职占 31.2% (74人)</text>
+<text x="32" y="240" font-size="12.5" font-weight="700" fill="#1E293B">C3 新人融入悬崖群</text>
+<text x="177" y="240" font-size="11.5" fill="#64748B">离职率 21.8%</text>
+<rect x="32" y="248" width="28.6" height="10" rx="2" fill="#CBD5E1"/>
+<text x="66.6" y="257" font-size="10.5" fill="#64748B">编制占 8.4%</text>
+<rect x="32" y="261" width="38.8" height="12" rx="2" fill="#E68A00"/>
+<text x="76.8" y="271" font-size="11" font-weight="700" fill="#E68A00">离职占 11.4% (27人)</text>
+<text x="32" y="296" font-size="12.5" font-weight="700" fill="#1E293B">C4 基层L1低薪群</text>
+<text x="177" y="296" font-size="11.5" fill="#64748B">离职率 10.8%</text>
+<rect x="32" y="304" width="62.2" height="10" rx="2" fill="#CBD5E1"/>
+<text x="100.2" y="313" font-size="10.5" fill="#64748B">编制占 18.3%</text>
+<rect x="32" y="317" width="41.5" height="12" rx="2" fill="#4A607A"/>
+<text x="79.5" y="327" font-size="11" font-weight="700" fill="#475569">离职占 12.2% (29人)</text>
+<text x="32" y="352" font-size="12.5" font-weight="700" fill="#1E293B">C5 其余稳态人群</text>
+<text x="177" y="352" font-size="11.5" fill="#64748B">离职率 6.8%</text>
+<rect x="32" y="360" width="143.1" height="10" rx="2" fill="#CBD5E1"/>
+<text x="181.1" y="369" font-size="10.5" fill="#64748B">编制占 42.1%</text>
+<rect x="32" y="373" width="60.2" height="12" rx="2" fill="#CBD5E1"/>
+<text x="98.2" y="383" font-size="11" font-weight="700" fill="#475569">离职占 17.7% (42人)</text>
+<text x="460" y="92" font-size="14" font-weight="700" fill="#1B365D">B. 12 个月留存干预 ROI 测算</text>
+<rect x="460" y="112" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="134" font-size="13" font-weight="700" fill="#1B365D">C1 一线销售攻坚包</text>
+<text x="816" y="134" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +495%</text>
+<text x="474" y="157" font-size="11.5" fill="#475569">预计多留住 16 人｜投入 $14.5万 → 省替换成本 $86.3万</text>
+<rect x="460" y="186" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="208" font-size="13" font-weight="700" fill="#1B365D">C2 产研减负与激励包</text>
+<text x="816" y="208" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +215%</text>
+<text x="474" y="231" font-size="11.5" fill="#475569">预计多留住 18 人｜投入 $19.7万 → 省替换成本 $62.1万</text>
+<rect x="460" y="260" width="370" height="62" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="474" y="282" font-size="13" font-weight="700" fill="#1B365D">C3 新人90天融入护航</text>
+<text x="816" y="282" text-anchor="end" font-size="13" font-weight="700" fill="#1F8A70">ROI +418%</text>
+<text x="474" y="305" font-size="11.5" fill="#475569">预计多留住 8 人｜投入 $4.5万 → 省替换成本 $23.3万</text>
+<rect x="460" y="338" width="370" height="70" rx="8" fill="#1B365D"/>
+<text x="476" y="364" font-size="13.5" font-weight="700" fill="#FFFFFF">总计：投入 $38.7 万 → 净收益 $133.0 万（ROI 343.7%）</text>
+<text x="476" y="388" font-size="12" fill="#CBD5E1">预计多留存 42 名骨干，全公司离职率由 16.12% 降至 13.27%</text>
+<text x="28" y="428" font-size="11" fill="#94A3B8">替换成本口径（SHRM 保守标准）：L1=6个月、L2=9个月、L3=12个月、L4–L5=18个月月薪；不含隐性业绩断档损失</text>
+</svg></div>
+  <div class="footer">HRBP People Analytics Portfolio · 王金凯 · 所有图表均为矢量 SVG，可直接拖入 PowerPoint 或浏览器打印导出 PDF</div>
+</div>
+</body>
+</html>
